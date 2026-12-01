@@ -78,6 +78,23 @@ Before adding keys, examine existing source files to match the project's format 
 - msgid is the source string itself: `msgid "Welcome to the dashboard"`
 - Context via msgctxt when the same string needs different translations
 
+## Describing Keys (YAML)
+
+In YAML source files, a comment directly above a key becomes its description. Reviewers read it next to the translation, and the AI uses it as context. When you add a key whose meaning isn't obvious from its name and text, describe where it's shown and what it does:
+
+```yaml
+en:
+  # Admin user management
+  users:
+    # Toast after an admin deletes a user from the users list
+    deleted: "%{name} was removed"
+```
+
+- A comment above a parent key applies to every key below it. Use it for a screen or feature.
+- Keep the comment directly above the key. A blank line in between breaks the link.
+- Write for a translator who has never seen the app: where the text appears, who sees it, what the placeholders hold.
+- Comments in the source-language file only. When you remove a key, remove its comment too.
+
 ## Glossary
 
 Run `npx @localheroai/cli glossary --output json` to get the project glossary. Use these terms consistently when writing user-facing strings.
