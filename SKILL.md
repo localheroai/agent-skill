@@ -27,7 +27,7 @@ When adding or modifying user-facing strings:
 4. Add/modify keys in source locale files
 5. Generate translations:
    - Check if any file in `.github/workflows/` references `localheroai/localhero-action`. If so, translations run automatically on PR — tell the user and skip the CLI step.
-   - Otherwise, run `npx @localheroai/cli translate --changed-only`. This translates only keys that differ from the base branch, keeping diffs small. Omit the flag to translate all missing keys.
+   - Otherwise, run `npx @localheroai/cli translate --changed-only`. This translates only keys that differ from the base branch, keeping diffs small. A language the branch added to `outputLocales` gets every missing key and article. Omit the flag to translate all missing keys.
 
 ## Web UI
 
