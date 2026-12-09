@@ -9,7 +9,7 @@ Translate missing keys in your i18n files using AI.
 ```bash
 npx @localheroai/cli translate                # Translate all missing keys
 npx @localheroai/cli translate --verbose      # Show detailed progress
-npx @localheroai/cli translate --changed-only # Only translate keys changed in current branch
+npx @localheroai/cli translate --changed-only # Only translate keys changed in current branch (plus everything missing in a language the branch added)
 npx @localheroai/cli translate --commit       # Auto-commit changes (for CI/CD)
 ```
 
